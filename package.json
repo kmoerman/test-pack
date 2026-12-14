@@ -1,1 +1,4 @@
-{"main":"main.js"}
+{ "name": "@kmoerman/test-pack"
+, "version": "0.1.0"
+, "main": "main.js"
+}
